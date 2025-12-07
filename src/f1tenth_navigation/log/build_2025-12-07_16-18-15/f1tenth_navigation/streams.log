@@ -1,0 +1,73 @@
+[0.010s] Invoking command in '/home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble /usr/bin/cmake /home/misys/shared_dir/sim_ws/src/f1tenth_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation
+[0.073s] -- The C compiler identification is GNU 11.4.0
+[0.133s] -- The CXX compiler identification is GNU 11.4.0
+[0.140s] -- Detecting C compiler ABI info
+[0.210s] -- Detecting C compiler ABI info - done
+[0.221s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.221s] -- Detecting C compile features
+[0.222s] -- Detecting C compile features - done
+[0.226s] -- Detecting CXX compiler ABI info
+[0.320s] -- Detecting CXX compiler ABI info - done
+[0.325s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.325s] -- Detecting CXX compile features
+[0.325s] -- Detecting CXX compile features - done
+[0.328s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.459s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.518s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.548s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.586s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.591s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.598s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.608s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.621s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.657s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.659s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.760s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.789s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.831s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.839s] -- Looking for pthread.h
+[0.925s] -- Looking for pthread.h - found
+[0.925s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.015s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.017s] -- Found Threads: TRUE  
+[1.077s] -- Found rclcpp_lifecycle: 16.0.15 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[1.093s] -- Found nav2_core: 1.1.20 (/opt/ros/humble/share/nav2_core/cmake)
+[1.279s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.279s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.368s] -- Found ackermann_msgs: 2.0.2 (/opt/ros/humble/share/ackermann_msgs/cmake)
+[1.444s] -- Configuring done
+[1.481s] -- Generating done
+[1.486s] -- Build files have been written to: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation
+[1.495s] Invoked command in '/home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble /usr/bin/cmake /home/misys/shared_dir/sim_ws/src/f1tenth_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation
+[1.497s] Invoking command in '/home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble /usr/bin/cmake --build /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation -- -j16 -l16
+[1.576s] [ 50%] [32mBuilding CXX object CMakeFiles/raceline_planner_plugin.dir/src/raceline_planner.cpp.o[0m
+[4.757s] [100%] [32m[1mLinking CXX shared library libraceline_planner_plugin.so[0m
+[4.964s] [100%] Built target raceline_planner_plugin
+[4.973s] Invoked command in '/home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble /usr/bin/cmake --build /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation -- -j16 -l16
+[4.986s] Invoking command in '/home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble /usr/bin/cmake --install /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation
+[5.000s] -- Install configuration: ""
+[5.001s] -- Execute custom install script
+[5.001s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation//global_planner_plugin.xml
+[5.014s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/lib/libraceline_planner_plugin.so
+[5.030s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/include/f1tenth_navigation/raceline_planner.hpp
+[5.044s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/lib/f1tenth_navigation/twist_to_drive.py
+[5.056s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/config/nav2_params.yaml
+[5.070s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/config/racelines/example_track.csv
+[5.082s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/launch/f1tenth_navigation.launch.py
+[5.096s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/ament_index/resource_index/package_run_dependencies/f1tenth_navigation
+[5.109s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/ament_index/resource_index/parent_prefix_path/f1tenth_navigation
+[5.122s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/environment/ament_prefix_path.sh
+[5.138s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/environment/ament_prefix_path.dsv
+[5.149s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/environment/path.sh
+[5.162s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/environment/path.dsv
+[5.175s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/local_setup.bash
+[5.187s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/local_setup.sh
+[5.200s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/local_setup.zsh
+[5.212s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/local_setup.dsv
+[5.223s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/package.dsv
+[5.237s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/ament_index/resource_index/packages/f1tenth_navigation
+[5.248s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/ament_index/resource_index/nav2_core__pluginlib__plugin/f1tenth_navigation
+[5.259s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/cmake/f1tenth_navigationConfig.cmake
+[5.272s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/cmake/f1tenth_navigationConfig-version.cmake
+[5.283s] -- Symlinking: /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/install/f1tenth_navigation/share/f1tenth_navigation/package.xml
+[5.299s] Invoked command in '/home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble /usr/bin/cmake --install /home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation

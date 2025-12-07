@@ -1,0 +1,1 @@
+/home/misys/shared_dir/sim_ws/build/perception/ament_cmake_environment_hooks/local_setup.sh

@@ -1,0 +1,7 @@
+{
+  "package_name": "f110_msgs",
+  "non_idl_tuples": [
+    "/home/misys/shared_dir/sim_ws/src/f110_msgs:msg/Obstacle.msg",
+    "/home/misys/shared_dir/sim_ws/src/f110_msgs:msg/ObstacleArray.msg"
+  ]
+}

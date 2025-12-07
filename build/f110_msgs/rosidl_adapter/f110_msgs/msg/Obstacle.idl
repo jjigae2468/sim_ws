@@ -1,0 +1,36 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from f110_msgs/msg/Obstacle.msg
+// generated code does not contain a copyright notice
+
+
+module f110_msgs {
+  module msg {
+    struct Obstacle {
+      int32 id;
+
+      float size;
+
+      float s_center;
+
+      float d_center;
+
+      float s_start;
+
+      float s_end;
+
+      float d_right;
+
+      float d_left;
+
+      float vs;
+
+      float vd;
+
+      boolean is_static;
+
+      boolean is_actually_a_gap;
+
+      boolean is_visible;
+    };
+  };
+};

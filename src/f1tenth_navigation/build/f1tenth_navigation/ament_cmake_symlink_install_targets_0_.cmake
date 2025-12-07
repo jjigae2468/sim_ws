@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/misys/shared_dir/sim_ws/src/f1tenth_navigation/build/f1tenth_navigation/libraceline_planner_plugin.so" "TARGETS" "raceline_planner_plugin" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")

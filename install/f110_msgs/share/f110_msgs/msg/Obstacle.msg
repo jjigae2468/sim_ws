@@ -1,0 +1,1 @@
+/home/misys/shared_dir/sim_ws/src/f110_msgs/msg/Obstacle.msg

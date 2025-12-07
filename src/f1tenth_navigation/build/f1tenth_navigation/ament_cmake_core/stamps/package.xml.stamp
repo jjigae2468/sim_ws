@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>f1tenth_navigation</name>
+  <version>1.0.0</version>
+  <description>Raceline-based Nav2 global planner for F1TENTH autonomous racing</description>
+
+  <maintainer email="your@example.com">Your Name</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- C++ dependencies -->
+  <depend>rclcpp</depend>
+  <depend>rclcpp_lifecycle</depend>
+  <depend>nav2_core</depend>
+  <depend>nav2_costmap_2d</depend>
+  <depend>nav_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>pluginlib</depend>
+
+  <!-- Python dependencies -->
+  <depend>rclpy</depend>
+  <depend>ackermann_msgs</depend>
+
+  <!-- Runtime dependencies -->
+  <exec_depend>nav2_bringup</exec_depend>
+  <exec_depend>nav2_mppi_controller</exec_depend>
+  <exec_depend>perception</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+    <nav2_core plugin="${prefix}/global_planner_plugin.xml" />
+  </export>
+</package>

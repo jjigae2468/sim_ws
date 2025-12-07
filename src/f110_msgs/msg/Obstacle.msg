@@ -1,0 +1,13 @@
+int32 id
+float32 size
+float32 s_center
+float32 d_center
+float32 s_start
+float32 s_end
+float32 d_right
+float32 d_left
+float32 vs
+float32 vd
+bool is_static
+bool is_actually_a_gap
+bool is_visible

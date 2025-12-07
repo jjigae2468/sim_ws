@@ -1,0 +1,45 @@
+[0.013s] Invoking command in '/home/misys/shared_dir/sim_ws/build/f1tenth_navigation': CMAKE_PREFIX_PATH=/home/misys/shared_dir/sim_ws/install/perception:/home/misys/shared_dir/sim_ws/install/f110_msgs:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation:/home/misys/shared_dir/sim_ws/install/hybrid_controller_cpp:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble LD_LIBRARY_PATH=/home/misys/shared_dir/sim_ws/install/f110_msgs/lib:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 /usr/bin/cmake /home/misys/shared_dir/sim_ws/src/f1tenth_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/misys/shared_dir/sim_ws/install/f1tenth_navigation
+[0.093s] -- The C compiler identification is GNU 11.4.0
+[0.167s] -- The CXX compiler identification is GNU 11.4.0
+[0.175s] -- Detecting C compiler ABI info
+[0.265s] -- Detecting C compiler ABI info - done
+[0.272s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.273s] -- Detecting C compile features
+[0.274s] -- Detecting C compile features - done
+[0.278s] -- Detecting CXX compiler ABI info
+[0.377s] -- Detecting CXX compiler ABI info - done
+[0.383s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.383s] -- Detecting CXX compile features
+[0.384s] -- Detecting CXX compile features - done
+[0.386s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.563s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.611s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.707s] -- Configuring done
+[0.708s] -- Generating done
+[0.709s] -- Build files have been written to: /home/misys/shared_dir/sim_ws/build/f1tenth_navigation
+[0.712s] Invoked command in '/home/misys/shared_dir/sim_ws/build/f1tenth_navigation' returned '0': CMAKE_PREFIX_PATH=/home/misys/shared_dir/sim_ws/install/perception:/home/misys/shared_dir/sim_ws/install/f110_msgs:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation:/home/misys/shared_dir/sim_ws/install/hybrid_controller_cpp:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble LD_LIBRARY_PATH=/home/misys/shared_dir/sim_ws/install/f110_msgs/lib:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 /usr/bin/cmake /home/misys/shared_dir/sim_ws/src/f1tenth_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/misys/shared_dir/sim_ws/install/f1tenth_navigation
+[0.714s] Invoking command in '/home/misys/shared_dir/sim_ws/build/f1tenth_navigation': CMAKE_PREFIX_PATH=/home/misys/shared_dir/sim_ws/install/perception:/home/misys/shared_dir/sim_ws/install/f110_msgs:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation:/home/misys/shared_dir/sim_ws/install/hybrid_controller_cpp:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble LD_LIBRARY_PATH=/home/misys/shared_dir/sim_ws/install/f110_msgs/lib:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 /usr/bin/cmake --build /home/misys/shared_dir/sim_ws/build/f1tenth_navigation -- -j16 -l16
+[0.766s] Invoked command in '/home/misys/shared_dir/sim_ws/build/f1tenth_navigation' returned '0': CMAKE_PREFIX_PATH=/home/misys/shared_dir/sim_ws/install/perception:/home/misys/shared_dir/sim_ws/install/f110_msgs:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation:/home/misys/shared_dir/sim_ws/install/hybrid_controller_cpp:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble LD_LIBRARY_PATH=/home/misys/shared_dir/sim_ws/install/f110_msgs/lib:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 /usr/bin/cmake --build /home/misys/shared_dir/sim_ws/build/f1tenth_navigation -- -j16 -l16
+[0.779s] Invoking command in '/home/misys/shared_dir/sim_ws/build/f1tenth_navigation': CMAKE_PREFIX_PATH=/home/misys/shared_dir/sim_ws/install/perception:/home/misys/shared_dir/sim_ws/install/f110_msgs:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation:/home/misys/shared_dir/sim_ws/install/hybrid_controller_cpp:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble LD_LIBRARY_PATH=/home/misys/shared_dir/sim_ws/install/f110_msgs/lib:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 /usr/bin/cmake --install /home/misys/shared_dir/sim_ws/build/f1tenth_navigation
+[0.788s] -- Install configuration: ""
+[0.789s] -- Execute custom install script
+[0.789s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/lib/f1tenth_navigation/twist_to_drive.py
+[0.805s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/launch/f1tenth_navigation.launch.py
+[0.819s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/config/nav2_params.yaml
+[0.828s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/config/racelines/example_track.csv
+[0.838s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/ament_index/resource_index/package_run_dependencies/f1tenth_navigation
+[0.854s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/ament_index/resource_index/parent_prefix_path/f1tenth_navigation
+[0.866s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/environment/ament_prefix_path.sh
+[0.876s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/environment/ament_prefix_path.dsv
+[0.884s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/environment/path.sh
+[0.894s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/environment/path.dsv
+[0.910s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/local_setup.bash
+[0.922s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/local_setup.sh
+[0.933s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/local_setup.zsh
+[0.944s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/local_setup.dsv
+[0.951s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/package.dsv
+[0.959s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/ament_index/resource_index/packages/f1tenth_navigation
+[0.967s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/cmake/f1tenth_navigationConfig.cmake
+[0.975s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/cmake/f1tenth_navigationConfig-version.cmake
+[0.982s] -- Symlinking: /home/misys/shared_dir/sim_ws/install/f1tenth_navigation/share/f1tenth_navigation/package.xml
+[0.996s] Invoked command in '/home/misys/shared_dir/sim_ws/build/f1tenth_navigation' returned '0': CMAKE_PREFIX_PATH=/home/misys/shared_dir/sim_ws/install/perception:/home/misys/shared_dir/sim_ws/install/f110_msgs:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation:/home/misys/shared_dir/sim_ws/install/hybrid_controller_cpp:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros:/opt/ros/humble LD_LIBRARY_PATH=/home/misys/shared_dir/sim_ws/install/f110_msgs/lib:/home/misys/shared_dir/sim_ws/install/f1tenth_navigation/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/nvidia/lib:/usr/local/nvidia/lib64 /usr/bin/cmake --install /home/misys/shared_dir/sim_ws/build/f1tenth_navigation

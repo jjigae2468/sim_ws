@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/misys/shared_dir/sim_ws/build/hybrid_controller_cpp/hybrid_controller_node" "TARGETS" "hybrid_controller_node" "DESTINATION" "lib/hybrid_controller_cpp")

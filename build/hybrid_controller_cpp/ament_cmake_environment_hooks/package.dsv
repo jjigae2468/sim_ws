@@ -1,0 +1,4 @@
+source;share/hybrid_controller_cpp/local_setup.bash
+source;share/hybrid_controller_cpp/local_setup.dsv
+source;share/hybrid_controller_cpp/local_setup.sh
+source;share/hybrid_controller_cpp/local_setup.zsh

@@ -1,0 +1,31 @@
+[0.532s] Invoking command in '/home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros': PYTHONPATH=/home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros/build --no-deps symlink_data
+[0.716s] running develop
+[0.820s] running egg_info
+[0.820s] creating f1tenth_gym_ros.egg-info
+[0.820s] writing f1tenth_gym_ros.egg-info/PKG-INFO
+[0.820s] writing dependency_links to f1tenth_gym_ros.egg-info/dependency_links.txt
+[0.820s] writing entry points to f1tenth_gym_ros.egg-info/entry_points.txt
+[0.820s] writing requirements to f1tenth_gym_ros.egg-info/requires.txt
+[0.820s] writing top-level names to f1tenth_gym_ros.egg-info/top_level.txt
+[0.820s] writing manifest file 'f1tenth_gym_ros.egg-info/SOURCES.txt'
+[0.821s] reading manifest file 'f1tenth_gym_ros.egg-info/SOURCES.txt'
+[0.822s] writing manifest file 'f1tenth_gym_ros.egg-info/SOURCES.txt'
+[0.861s] running build_ext
+[0.861s] Creating /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/lib/python3.10/site-packages/f1tenth-gym-ros.egg-link (link to .)
+[0.861s] Installing gym_bridge script to /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/lib/f1tenth_gym_ros
+[0.861s] 
+[0.861s] Installed /home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros
+[0.861s] running symlink_data
+[0.862s] creating /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/ament_index
+[0.862s] creating /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/ament_index/resource_index
+[0.862s] creating /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/ament_index/resource_index/packages
+[0.862s] symbolically linking /home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros/resource/f1tenth_gym_ros -> /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/ament_index/resource_index/packages
+[0.862s] symbolically linking /home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros/package.xml -> /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros
+[0.862s] creating /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/launch
+[0.862s] symbolically linking /home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros/launch/gym_bridge_launch.py -> /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/launch
+[0.862s] symbolically linking /home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros/launch/ego_racecar.xacro -> /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/launch
+[0.862s] symbolically linking /home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros/launch/opp_racecar.xacro -> /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/launch
+[0.862s] symbolically linking /home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros/launch/gym_bridge.rviz -> /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/launch
+[0.862s] creating /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/config
+[0.862s] symbolically linking /home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros/config/sim.yaml -> /home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/share/f1tenth_gym_ros/config
+[0.888s] Invoked command in '/home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros' returned '0': PYTHONPATH=/home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/misys/shared_dir/sim_ws/install/f1tenth_gym_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/misys/shared_dir/sim_ws/build/f1tenth_gym_ros/build --no-deps symlink_data

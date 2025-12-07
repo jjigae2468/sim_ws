@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/misys/shared_dir/sim_ws/build/perception/obstacle_detector_node" "/home/misys/shared_dir/sim_ws/build/perception/tracking_node" "TARGETS" "obstacle_detector_node" "tracking_node" "DESTINATION" "lib/perception")

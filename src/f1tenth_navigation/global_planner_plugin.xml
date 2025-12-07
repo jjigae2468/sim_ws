@@ -1,0 +1,9 @@
+<library path="f1tenth_navigation">
+  <class
+    type="f1tenth_navigation::RacelinePlanner"
+    base_class_type="nav2_core::GlobalPlanner">
+    <description>
+      CSV raceline-based global planner for F1TENTH autonomous racing
+    </description>
+  </class>
+</library>
